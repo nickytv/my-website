@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELVET PRIVÉ | Exclusive Access</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0c0c0c;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* AGE VERIFICATION */
+#ageGate {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 9999;
+    text-align: center;
+}
+
+#ageGate button {
+    margin: 10px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.enterBtn {
+    background: gold;
+    color: black;
+}
+
+.exitBtn {
+    background: crimson;
+    color: white;
+}
+
+/* HEADER */
+header {
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(to bottom, #111, #000);
+}
+
+h1 {
+    font-size: 48px;
+    letter-spacing: 3px;
+    color: gold;
+}
+
+.subtitle {
+    opacity: 0.7;
+    font-size: 18px;
+}
+
+/* COUNTDOWN */
+.countdown {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #ffcc00;
+}
+
+/* PREVIEW IMAGES */
+.preview {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+
+.preview img {
+    width: 250px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    filter: blur(12px);
+    transition: 0.3s;
+}
+
+.preview img:hover {
+    filter: blur(1px);
+}
+
+.video-preview :hover {
+    filter: blur(1px);
+}
+
+/* SUBSCRIPTION CARD */
+.card {
+    background: #111;
+    width: 90%;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.3);
+    text-align: center;
+}
+
+.price {
+    font-size: 36px;
+    color: gold;
+    margin: 20px 0;
+}
+
+.features {
+    text-align: left;
+    margin: 20px 0;
+}
+
+.features li {
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffcc00;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.5;
+}
+
+.video-preview {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.video-preview video {
+    width: 70%;
+    max-width: 500px;
+    border-radius: 20px;
+    filter: blur(8px);
+    box-shadow: 0 0 40px rgba(255,215,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- AGE GATE -->
+<div id="ageGate">
+    <h2>Je moet 18 jaar of ouder zijn om naar binnen te mogen.</h2>
+    <p>Deze site bevat exclusieve content voor volwassenen.</p>
+    <button class="enterBtn" onclick="enterSite()">Ik ben 18+</button>
+    <button class="exitBtn" onclick="leaveSite()">Uitgang</button>
+</div>
+
+<header>
+    <h1>VELVET PRIVÉ</h1>
+    <p class="subtitle">Prive • Exclusief • Exclusieve toegang</p>
+    <div class="countdown">
+      Beperkte aanbieding eindigt over  : <span id="timer"></span>
+    </div>
+</header>
+
+</section>
+
+<section class="video-preview">
+    <video autoplay muted loop playsinline>
+        <source src="fuckk.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</section>
+
+<div class="card">
+
+<section class="preview">
+    <img src="tww.jpg_small" alt="">
+    <img src="ttw.jpg_small" alt="">
+    <img src="nicyyy.jpg_large" alt="">
+</section>
+
+<div class="card">
+    <div class="price">VIP-toeslag €50 </div>
+
+    <ul class="features">
+        <li>✔ Exclusieve VIP-content</li>
+        <li>✔ Wekelijkse exclusieve releases</li>
+        <li>✔ Directe toegang</li>
+        <li>✔ Premiumervaring</li>
+        <li>✔ privé-seksvideo's </li>
+    </ul>
+
+    <a href="https://startselect.com/nl-en/cart/payment" class="btn" target="_blank">
+        Abonneer u nu
+    </a>
+</div>
+
+<footer>
+    © 2026 Velvet Privé. All Rights Reserved.
+</footer>
+
+<script>
+
+/* AGE GATE */
+function enterSite() {
+    document.getElementById("ageGate").style.display = "none";
+}
+
+function leaveSite() {
+    window.location.href = "https://google.com";
+}
+
+/* COUNTDOWN TIMER */
+var countDownDate = new Date().getTime() + (48 * 60 * 60 * 1000); // 48 hours
+
+var x = setInterval(function() {
+    var now = new Date().getTime();
+    var distance = countDownDate - now;
+
+    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+    document.getElementById("timer").innerHTML = 
+    hours + "h " + minutes + "m " + seconds + "s ";
+
+    if (distance < 0) {
+        clearInterval(x);
+        document.getElementById("timer").innerHTML = "Offer Expired";
+    }
+}, 1000);
+
+</script>
+
+</body>
+</html>
